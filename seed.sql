@@ -1,0 +1,2 @@
+-- Intentionally empty: no fabricated availability, venues, prices or ratings.
+-- Phase 3 adds a clearly labeled demo venue set.
